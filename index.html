@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhijeet's Portfolio - Matrix AI Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Matrix Rain Background -->
+    <div class="matrix-bg" id="matrixBg"></div>
+
+    <!-- Welcome Animation -->
+    <div class="welcome-container" id="welcomeContainer">
+        <div>
+            <div class="welcome-text" id="welcomeText">WELCOME TO<br>ABHIJEET'S PORTFOLIO</div>
+            <div class="welcome-subtitle">Initializing AI Assistant<span class="loading-dots"></span></div>
+        </div>
+    </div>
+
+    <!-- AI Bot Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-container">
+            <button class="close-button" id="closeButton" aria-label="Close modal">&times;</button>
+            
+            <div class="audio-controls">
+                <button class="audio-btn" id="speakBtn" aria-label="Toggle Speech" title="Speech On/Off">🔊</button>
+                <button class="audio-btn" id="volumeBtn" aria-label="Volume Control" title="Volume Control">🎵</button>
+            </div>
+            
+            <div class="bot-header">
+                <div class="bot-avatar">🤖</div>
+                <div class="bot-name">AI Assistant</div>
+            </div>
+
+            <!-- Speech Caption Area -->
+            <div class="speech-caption">
+                <div class="caption-text" id="captionText"></div>
+            </div>
+
+            <!-- Bot Content -->
+            <div class="bot-content">
+                <div class="option-buttons" id="optionButtons">
+                    <button class="option-btn" data-role="recruiter">
+                        <span class="emoji">👔</span>
+                        <div class="title">RECRUITER</div>
+                        <div class="subtitle">View Skills & Achievements</div>
+                    </button>
+                    
+                    <button class="option-btn" data-role="client">
+                        <span class="emoji">🏢</span>
+                        <div class="title">CLIENT</div>
+                        <div class="subtitle">See Web Solutions</div>
+                    </button>
+                </div>
+
+                <div class="confirmation-message" id="confirmationMessage"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+        
+</body>
+</html>
